@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raffi Gumilang Ahmad — System Analyst</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a class="nav-brand" href="#profile">Raffi Gumilang Ahmad</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#profile"     class="nav-link">Profile</a></li>
+        <li><a href="#experience"  class="nav-link">Experience</a></li>
+        <li><a href="#skills"      class="nav-link">Skills &amp; Tools</a></li>
+        <li><a href="#projects"    class="nav-link">Projects</a></li>
+        <li><a href="#certificate" class="nav-link">Certificate</a></li>
+        <li><a href="#contact"     class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="profile" class="section hero-section">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="hero-grid fade-in">
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-ring">
+          <div class="hero-photo-placeholder">
+            <img src="Raffi Gumilang.jpeg" alt="Raffi Gumilang Ahmad" />
+          </div>
+        </div>
+      </div>
+      <div class="hero-text">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">Raffi Gumilang Ahmad</h1>
+        <p class="hero-role"><span id="typed-text"></span><span class="cursor">|</span></p>
+        <p class="hero-summary">
+          A System Analyst with hands-on experience in Warehouse Management Systems and Banking Applications.
+          I decompose complex business processes into structured system logic, validate data integrity through SQL,
+          and ensure end-to-end accuracy across enterprise workflows — delivering reliable, audit-ready solutions.
+        </p>
+        <div class="hero-badges">
+          <span class="badge"><i class="fa-solid fa-graduation-cap"></i>&nbsp; Bina Nusantara University — GPA 3.53 / 4.00</span>
+          <span class="badge"><i class="fa-solid fa-location-dot"></i>&nbsp; South Tangerang, Banten, ID</span>
+        </div>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact"  class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Career</span>
+        <h2 class="section-title">Professional Experience</h2>
+        <p class="section-sub">Enterprise systems across manufacturing and banking verticals.</p>
+      </div>
+      <div class="exp-grid">
+
+        <div class="exp-card glass fade-in">
+          <div class="exp-card-top">
+            <div class="exp-icon-wrap polytron"><i class="fa-solid fa-warehouse"></i></div>
+            <div class="exp-title-block">
+              <h3 class="exp-company">PT. Hartono Istana Teknologi (Polytron)</h3>
+              <p class="exp-role">System Analyst — Warehouse Management System</p>
+            </div>
+            <span class="exp-period">2024 – 2025</span>
+          </div>
+          <div class="exp-tag-row">
+            <span class="tag">Manufacturing</span><span class="tag">Distribution</span>
+            <span class="tag">MySQL</span><span class="tag">WMS</span>
+          </div>
+          <ul class="exp-list">
+            <li>Analysed end-to-end warehouse flows — inbound, outbound, and stock adjustment — and translated business requirements into structured system logic within the WMS.</li>
+            <li>Designed and executed SQL queries (MySQL) for data retrieval, transaction validation, and inventory balance reporting across multiple relational tables.</li>
+            <li>Engineered a blocking validation rule preventing items flagged as damaged (block_qty &gt; 0) from being released in outbound transactions, directly mitigating inventory control risk.</li>
+            <li>Verified INSERT, UPDATE, and transaction-logging operations to maintain end-to-end data integrity across the inventory lifecycle.</li>
+            <li>Collaborated with developers and stakeholders to document, reproduce, and resolve system defects within agreed timelines.</li>
+            <li>Designed UI layouts and user flows in Figma to support system usability discussions with the product team.</li>
+          </ul>
+        </div>
+
+        <div class="exp-card glass fade-in">
+          <div class="exp-card-top">
+            <div class="exp-icon-wrap cimb"><i class="fa-solid fa-building-columns"></i></div>
+            <div class="exp-title-block">
+              <h3 class="exp-company">PT. CIMB Niaga</h3>
+              <p class="exp-role">QA Analyst — Banking Systems</p>
+            </div>
+            <span class="exp-period">2025 – Present</span>
+          </div>
+          <div class="exp-tag-row">
+            <span class="tag">Banking</span><span class="tag">ETL Validation</span>
+            <span class="tag">UFT One</span><span class="tag">UAT</span>
+          </div>
+          <ul class="exp-list">
+            <li>Executed comprehensive manual test scenarios validating application functionality against banking business requirements and regulatory standards.</li>
+            <li>Validated ETL data flows from core banking systems (ACS400 / SIBS) to reporting tables, ensuring accurate aggregation, transformation, and financial figure calculation.</li>
+            <li>Identified discrepancies between source data and generated statement outputs — including a critical billing calculation error from incomplete ETL mapping — and coordinated resolution before UAT sign-off.</li>
+            <li>Supported the One Statement project, a multi-template consolidated customer financial statement system covering billing, monthly expenditure, and regulatory reporting.</li>
+            <li>Authored UFT One automation scripts for regression and batch-processing simulation, ensuring system stability under high-volume load scenarios.</li>
+            <li>Maintained complete test case documentation, defect logs, and resolution records aligned with banking compliance and audit requirements.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Capabilities</span>
+        <h2 class="section-title">Skills &amp; Tools</h2>
+        <p class="section-sub">A focused stack built for system analysis, QA, and data validation.</p>
+      </div>
+
+      <h3 class="skills-group-title fade-in">Technical Skills</h3>
+      <div class="skills-grid">
+        <div class="skill-card glass fade-in"><i class="fa-solid fa-sitemap"></i><span>System Analysis &amp; Business Logic</span></div>
+        <div class="skill-card glass fade-in"><i class="fa-solid fa-vials"></i><span>Manual &amp; Automation Testing</span></div>
+        <div class="skill-card glass fade-in"><i class="fa-solid fa-database"></i><span>SQL &amp; Database Management</span></div>
+        <div class="skill-card glass fade-in"><i class="fa-solid fa-boxes-stacked"></i><span>Warehouse Management System</span></div>
+        <div class="skill-card glass fade-in"><i class="fa-solid fa-map"></i><span>User Journey Mapping</span></div>
+        <div class="skill-card glass fade-in"><i class="fa-solid fa-pen-ruler"></i><span>UI/UX Fundamentals</span></div>
+      </div>
+
+      <h3 class="skills-group-title fade-in" style="margin-top:3rem;">Tools</h3>
+      <div class="skills-grid">
+        <div class="skill-card glass fade-in"><i class="fa-solid fa-leaf"></i><span>MySQL / dBeaver</span></div>
+        <div class="skill-card glass fade-in"><i class="fa-brands fa-figma"></i><span>Figma</span></div>
+        <div class="skill-card glass fade-in"><i class="fa-solid fa-server"></i><span>AS400 / ACS400 / SIBS</span></div>
+        <div class="skill-card glass fade-in"><i class="fa-solid fa-robot"></i><span>UFT One Automation</span></div>
+        <div class="skill-card glass fade-in"><i class="fa-solid fa-diagram-project"></i><span>Visual Paradigm</span></div>
+        <div class="skill-card glass fade-in"><i class="fa-brands fa-microsoft"></i><span>Microsoft Office</span></div>
+      </div>
+
+      <h3 class="skills-group-title fade-in" style="margin-top:3rem;">Soft Skills</h3>
+      <div class="soft-skills-row fade-in">
+        <span class="soft-chip"><i class="fa-solid fa-brain"></i> Analytical Thinking</span>
+        <span class="soft-chip"><i class="fa-solid fa-puzzle-piece"></i> Problem Solving</span>
+        <span class="soft-chip"><i class="fa-solid fa-comments"></i> Communication</span>
+        <span class="soft-chip"><i class="fa-solid fa-people-group"></i> Team Collaboration</span>
+        <span class="soft-chip"><i class="fa-solid fa-magnifying-glass"></i> Attention to Detail</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Work</span>
+        <h2 class="section-title">Projects</h2>
+        <p class="section-sub">Selected deliverables demonstrating analytical rigour and system design capability.</p>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-img-wrap">
+          <a href="https://www.figma.com/design/suHc73C4JSGrgAFnXLDZ7M/Sokin?node-id=0-1&t=fpDZkzWrOT1yYrr0-1" target="_blank" rel="noopener" class="project-img-link">
+            <img 
+              src="sokin-thumbnail.png" 
+              alt="Sokin App Preview" 
+              class="project-thumb"
+            />
+            <div class="project-overlay">
+              <span class="overlay-tag"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Project</span>
+            </div>
+          </a>
+        </div>
+          <div class="project-body">
+            <h3 class="project-title">Sokin — Campus Ride-Sharing App</h3>
+            <p class="project-desc">Designed a campus-focused peer ride-sharing application from the ground up. Delivered a high-fidelity UI prototype in Figma, Data Information Model (DIM), Use Case diagrams (ISAD), and a Domain Model Class Diagram (AISAD) — fully documenting the system's business logic and data architecture.</p>
+            <div class="project-tags">
+              <span class="tag">Figma</span><span class="tag">Use Case</span><span class="tag">DIM</span><span class="tag">Visual Paradigm</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass fade-in">
+          <div class="project-img-wrap">
+            <a href="https://your-polytron-link.com" target="_blank" rel="noopener" class="project-img-link"><img 
+            src="polytron-thumbnail.png" 
+            alt="Stock Block Validation" 
+            class="project-thumb"/>
+        <div class="project-overlay">
+      <span class="overlay-tag"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Project</span>
+    </div>
+  </a>
+        </div>
+          <div class="project-body">
+            <h3 class="project-title">Stock Block Validation — Polytron WMS</h3>
+            <p class="project-desc">Identified a critical gap in outbound transaction logic allowing blocked inventory to be inadvertently dispatched. Designed and validated a SQL-driven blocking rule (Available Qty = qty − block_qty) that automatically restricts outbound processing whenever block_qty &gt; 0 — eliminating the risk of releasing damaged stock.</p>
+            <div class="project-tags">
+              <span class="tag">MySQL</span><span class="tag">WMS</span><span class="tag">System Logic</span><span class="tag">Inventory Control</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass fade-in">
+          <div class="project-img-wrap">
+            <div class="project-img-placeholder p-amber"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+            <div class="project-overlay"><span class="overlay-tag">Banking · ETL · Automation</span></div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">One Statement — CIMB Niaga</h3>
+            <p class="project-desc">Validated the ETL pipeline transforming data from core banking systems (ACS400 / SIBS) into a consolidated multi-template customer statement application. Uncovered billing calculation discrepancies from incomplete ETL mapping and resolved them before UAT sign-off. Authored UFT One automation scripts for batch-volume regression testing.</p>
+            <div class="project-tags">
+              <span class="tag">ETL Validation</span><span class="tag">ACS400</span><span class="tag">UFT One</span><span class="tag">UAT</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass fade-in">
+          <div class="project-img-wrap">
+            <div class="project-img-placeholder p-purple"><i class="fa-solid fa-file-lines"></i></div>
+            <div class="project-overlay"><span class="overlay-tag">Research · UX · LLM</span></div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Public Transport UX Research — Academic Paper</h3>
+            <p class="project-desc">Co-authored a research paper analysing adoption barriers of the JakLingko public transport application. Applied User Journey Mapping with LLM-assisted thematic analysis across 15 active users. Identified schedule inaccuracy as the primary pain point and produced actionable UI/UX recommendations for improving digital transit services.</p>
+            <div class="project-tags">
+              <span class="tag">User Journey Mapping</span><span class="tag">LLM</span><span class="tag">UX Research</span><span class="tag">Binus University</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATE -->
+  <section id="certificate" class="section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Credentials</span>
+        <h2 class="section-title">Certificates</h2>
+        <p class="section-sub">Ongoing commitment to professional development.</p>
+      </div>
+      <div class="cert-grid fade-in">
+        <div class="cert-card glass">
+          <div class="cert-img-placeholder">
+            <i class="fa-solid fa-certificate"></i>
+            <p>FreeCodeCamp</p>
+            <span><img src="Certificate FreeCodeCamp.jpeg" alt=""></span>
+          </div>
+          <div class="cert-body"><h4>Professional Certificate</h4><p>Issuing Organisation</p></div>
+        </div>
+        <div class="cert-card glass">
+          <div class="cert-img-placeholder">
+            <i class="fa-solid fa-certificate"></i>
+            <p>Certificate Of Appretiation</p>
+            <span><img src="Certificate ICISS.jpeg" alt=""></span>
+          </div>
+          <div class="cert-body"><h4>Professional Certificate</h4><p>Issuing Organisation</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Connect</span>
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="section-sub">Open to new opportunities in enterprise systems, banking technology, and QA engineering.</p>
+      </div>
+      <div class="contact-grid fade-in">
+        <div class="contact-info glass">
+          <h3>Contact Details</h3>
+          <p class="contact-tagline">Whether you are a recruiter, collaborator, or fellow analyst — feel free to reach out.</p>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:raffigumilangg@gmail.com" class="contact-value">raffigumilangg@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <span class="contact-label">Phone / WhatsApp</span>
+              <a href="tel:+628118877281" class="contact-value">+62 811 8877 281</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-brands fa-linkedin"></i></div>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/raffigumilang" target="_blank" rel="noopener" class="contact-value">linkedin.com/in/raffigumilang</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap glass">
+          <h3>Send a Message</h3>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Your full name" />
+            <span class="form-error" id="nameErr"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="your@email.com" />
+            <span class="form-error" id="emailErr"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="How can I help you?"></textarea>
+            <span class="form-error" id="msgErr"></span>
+          </div>
+          <button class="btn btn-primary btn-full" id="sendBtn" onclick="submitForm()">
+            <i class="fa-solid fa-paper-plane"></i>&nbsp; Send Message
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fa-solid fa-circle-check"></i> Message sent — I'll be in touch shortly!
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <p class="footer-name">Raffi Gumilang Ahmad</p>
+      <div class="footer-socials">
+        <a href="mailto:raffigumilangg@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/raffigumilang" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="tel:+628118877281" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+      </div>
+      <p class="footer-copy">© 2026 Raffi Gumilang Ahmad. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="backToTop" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>
